@@ -1,0 +1,226 @@
+[
+ {
+  "num": 1,
+  "title": "Course Introduction",
+  "folder": "lec01-course-introduction",
+  "slides": "static_files/ppts/Lec-1-Introduction.pdf",
+  "scribe": "static_files/ppts/Lec-1-Introduction-annotated.pdf",
+  "video": "https://youtu.be/p8T48sqIGao"
+ },
+ {
+  "num": 2,
+  "title": "Introduction to Language Models and Neural Language Models",
+  "folder": "lec02-introduction-to-language-models-and-neural",
+  "slides": "static_files/ppts/Lec-2-Intro to LM.pdf",
+  "scribe": "static_files/ppts/Lec-2-Intro to LM-annotated.pdf",
+  "video": "https://youtu.be/OUDGFL0KjLk"
+ },
+ {
+  "num": 3,
+  "title": "Introduction to Transformers - I",
+  "folder": "lec03-introduction-to-transformers-i",
+  "slides": "static_files/ppts/Lec-3-Transformers.pdf",
+  "scribe": "static_files/ppts/Lec-3-Transformers-annotated.pdf",
+  "video": "https://youtu.be/ThjUxfTvY2A"
+ },
+ {
+  "num": 4,
+  "title": "Introduction to Transformers - II",
+  "folder": "lec04-introduction-to-transformers-ii",
+  "slides": "static_files/ppts/Lec-4-Pre-training strategies.pdf",
+  "scribe": "static_files/ppts/Lec-4-Pre-training strategies-annotated.pdf",
+  "video": "https://youtu.be/IlbwS-MtleM"
+ },
+ {
+  "num": 5,
+  "title": "Introduction to Transformers - III",
+  "folder": "lec05-introduction-to-transformers-iii",
+  "slides": "static_files/ppts/Lec-5-Alignment_RLHF_DPO.pdf",
+  "scribe": "static_files/ppts/Lec-5-Alignment_RLHF_DPO-annotated.pdf",
+  "video": "https://youtu.be/YhJbQEswbqw"
+ },
+ {
+  "num": 6,
+  "title": "Privacy - I: Introduction to Privacy and Text Sanitization",
+  "folder": "lec06-privacy-i-introduction-to-privacy-and-text",
+  "slides": "static_files/ppts/Lec-6-Privacy_L1.pdf",
+  "scribe": "static_files/ppts/Lec-6-Privacy_L1-annotated.pdf",
+  "video": "https://youtu.be/nlnf8ASuEwI"
+ },
+ {
+  "num": 7,
+  "title": "Privacy - II: Privacy Attacks in LLMs",
+  "folder": "lec07-privacy-ii-privacy-attacks-in-llms",
+  "slides": "static_files/ppts/Lec-7-Privacy_L2.pdf",
+  "scribe": "static_files/ppts/Lec-7-Privacy_L2-annotated.pdf",
+  "video": "https://youtu.be/IYzxqgOzCfg"
+ },
+ {
+  "num": 8,
+  "title": "Privacy - III: Privacy Defenses in LLMs",
+  "folder": "lec08-privacy-iii-privacy-defenses-in-llms",
+  "slides": "static_files/ppts/Lec-8-Privacy_L3.pdf",
+  "scribe": "static_files/ppts/Lec-8-Privacy_L3-annotated.pdf",
+  "video": "https://youtu.be/nZ7yB8jqCVM"
+ },
+ {
+  "num": 9,
+  "title": "Security and Robustness - I: Finding and Evaluating Adversarial Inputs",
+  "folder": "lec09-security-and-robustness-i-finding-and",
+  "slides": "static_files/ppts/Lec-10-Security_L1.pdf",
+  "scribe": "static_files/ppts/Lec-10-Security_L1-annotated.pdf",
+  "video": "https://youtu.be/uYH5j8MuGr4"
+ },
+ {
+  "num": 10,
+  "title": "Security and Robustness - II: Why Safety Training Fails",
+  "folder": "lec10-security-and-robustness-ii-why-safety-training",
+  "slides": "static_files/ppts/Lec-11-Security_L2.pdf",
+  "scribe": "static_files/ppts/Lec-11-Security_L2-annotated.pdf",
+  "video": "https://youtu.be/iva6ptXvbTs"
+ },
+ {
+  "num": 11,
+  "title": "Security and Robustness - III: Monitoring and Securing LLM Agents",
+  "folder": "lec11-security-and-robustness-iii-monitoring-and",
+  "slides": "static_files/ppts/Lec-12-Security_L3.pdf",
+  "scribe": "static_files/ppts/Lec-12-Security_L3-annotated.pdf",
+  "video": "https://youtu.be/GvmRQ5Nrp-k"
+ },
+ {
+  "num": 12,
+  "title": "Bias and Fairness - I: Introduction",
+  "folder": "lec12-bias-and-fairness-i-introduction",
+  "slides": "static_files/ppts/Lec-13-BiasFairness_L1.pdf",
+  "scribe": "static_files/ppts/Lec-13-BiasFairness_L1-annotated.pdf",
+  "video": "https://youtu.be/2ceINkZ9bjA"
+ },
+ {
+  "num": 13,
+  "title": "Bias and Fairness - II: Metrics",
+  "folder": "lec13-bias-and-fairness-ii-metrics",
+  "slides": "static_files/ppts/Lec-14-BiasFairness_L2.pdf",
+  "scribe": "",
+  "video": "https://youtu.be/ZmWR-g38fgM"
+ },
+ {
+  "num": 14,
+  "title": "Bias and Fairness - III: Mitigation",
+  "folder": "lec14-bias-and-fairness-iii-mitigation",
+  "slides": "static_files/ppts/Lec-15-BiasFairness_L3.pdf",
+  "scribe": "",
+  "video": "https://youtu.be/4Zk6p6kFkyM"
+ },
+ {
+  "num": 15,
+  "title": "Watermarking - I",
+  "folder": "lec15-watermarking-i",
+  "slides": "static_files/ppts/Lec-16-17-Watermarking.pdf",
+  "scribe": "",
+  "video": "https://youtu.be/MaKJ1rCPUrk"
+ },
+ {
+  "num": 16,
+  "title": "Watermarking - II",
+  "folder": "lec16-watermarking-ii",
+  "slides": "static_files/ppts/Lec-16-17-Watermarking.pdf",
+  "scribe": "",
+  "video": "https://youtu.be/pwbXcvSe05I"
+ },
+ {
+  "num": 17,
+  "title": "Uncertainty in LLMs - I: Trustworthy Confidence",
+  "folder": "lec17-uncertainty-in-llms-i-trustworthy-confidence",
+  "slides": "static_files/ppts/Lec-18-Uncertainty-L1.pdf",
+  "scribe": "",
+  "video": "https://youtu.be/_s7L35OpTfY"
+ },
+ {
+  "num": 18,
+  "title": "Uncertainty in LLMs - II: Semantic and Claim-Level Risk",
+  "folder": "lec18-uncertainty-in-llms-ii-semantic-and-claim-level",
+  "slides": "static_files/ppts/Lec-19-Uncertainty-L2.pdf",
+  "scribe": "",
+  "video": "https://youtu.be/j7qayoke6V0"
+ },
+ {
+  "num": 19,
+  "title": "Uncertainty in LLMs - III: Safe Non-Answering",
+  "folder": "lec19-uncertainty-in-llms-iii-safe-non-answering",
+  "slides": "static_files/ppts/Lec-20-Uncertainty-L3.pdf",
+  "scribe": "",
+  "video": "https://youtu.be/VX1rfoF7oTU"
+ },
+ {
+  "num": 20,
+  "title": "Uncertainty in LLMs - IV: Accountable LLM Systems",
+  "folder": "lec20-uncertainty-in-llms-iv-accountable-llm-systems",
+  "slides": "static_files/ppts/Lec-21-Uncertainty-L4.pdf",
+  "scribe": "",
+  "video": "https://youtu.be/RbvPsm_Re_4"
+ },
+ {
+  "num": 21,
+  "title": "Hallucination in LLMs - I: Why LLMs Hallucinate?",
+  "folder": "lec21-hallucination-in-llms-i-why-llms-hallucinate",
+  "slides": "static_files/ppts/Lec-22-Hallucination-L1.pdf",
+  "scribe": "",
+  "video": "https://youtu.be/TO8OllDhSdI"
+ },
+ {
+  "num": 22,
+  "title": "Hallucination in LLMs - II: How much do LLMs Hallucinate?",
+  "folder": "lec22-hallucination-in-llms-ii-how-much-do-llms",
+  "slides": "static_files/ppts/Lec-23-Hallucination-L2.pdf",
+  "scribe": "",
+  "video": "https://youtu.be/_IJkOECQ1-U"
+ },
+ {
+  "num": 23,
+  "title": "Hallucination in LLMs - III: What can we do?",
+  "folder": "lec23-hallucination-in-llms-iii-what-can-we-do",
+  "slides": "static_files/ppts/Lec-24-Hallucination-L3.pdf",
+  "scribe": "",
+  "video": "https://youtu.be/529CsQyurFg"
+ },
+ {
+  "num": 24,
+  "title": "Interpretability - I: Objectives and Motivations",
+  "folder": "lec24-interpretability-i-objectives-and-motivations",
+  "slides": "static_files/ppts/Lec-25-Interpretability-L1.pdf",
+  "scribe": "",
+  "video": "https://youtu.be/iCv4HbZzt9M"
+ },
+ {
+  "num": 25,
+  "title": "Interpretability - II: Objectives and Motivations",
+  "folder": "lec25-interpretability-ii-objectives-and-motivations",
+  "slides": "static_files/ppts/Lec-26-Interpretability-L2.pdf",
+  "scribe": "",
+  "video": "https://youtu.be/Rwh4IVVTHrY"
+ },
+ {
+  "num": 26,
+  "title": "Interpretability - III: Circuits in LLMs",
+  "folder": "lec26-interpretability-iii-circuits-in-llms",
+  "slides": "static_files/ppts/Lec-27-Interpretability-L3.pdf",
+  "scribe": "static_files/ppts/Lec-27-Interpretability-L3-annotated.pdf",
+  "video": "https://youtu.be/VsskR7Zo1KQ"
+ },
+ {
+  "num": 27,
+  "title": "Interpretability - IV: Causal Abstraction",
+  "folder": "lec27-interpretability-iv-causal-abstraction",
+  "slides": "static_files/ppts/Lec-28-Interpretability-L4.pdf",
+  "scribe": "static_files/ppts/Lec-28-Interpretability-L4-annotated.pdf",
+  "video": "https://youtu.be/6IxTRXql9dI"
+ },
+ {
+  "num": 28,
+  "title": "Wrap Up",
+  "folder": "lec28-wrap-up",
+  "slides": "static_files/ppts/Lec-29-Closing.pdf",
+  "scribe": "static_files/ppts/Lec-29-Closing-Annotated.pdf",
+  "video": "https://youtu.be/O4PS6fFPlOQ"
+ }
+]
